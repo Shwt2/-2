@@ -1,0 +1,8 @@
+{
+  "name": "Remix: منظومة مبيعات ومخازن",
+  "description": "منظومة سحابية متكاملة للمبيعات والمخازن ونقاط البيع السريع مخصصة للسوق الليبي مع دعم أسعار الصرف المتعددة والديون والطباعة الحرارية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
